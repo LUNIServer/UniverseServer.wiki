@@ -1,14 +1,13 @@
-While playing, the client goes through different states. this is not a linear process and can occur have various reasons. The player could log in, click play on a character, use the "Switch Character" button in the main menu, etc. To account for this and to establish a precise naming convention on which "Phase" the client currently is in, I propose the following diagram.
+While playing, the client goes through different states. This is not a linear process, which can have various reasons: The player could log in, click "play" on a character, use the "switch character" button in the main menu, etc. Taking this into account, I suggest the following diagram to establish a precise naming convention on which "phase" the client currently is in.
 
-All the session changes between brackets should not occur, because the user has already
-been redirected to another server, so that these should not take effect
+All the session changes in brackets must not affect the session phase, since the server is no longer responsible for the client session. 
 
 								|---------------|---------------|---------------|---------------|
 								|   CONNECTED   |   LOGGED IN   |    PLAYING    |    INWORLD    |
 	-----|----------------------|---------------|---------------|---------------|---------------|
 	AUTH |  CONNECT         ----+--->           |               |               |               |
 	AUTH |  LOGIN               |           ----+--->           |               |               |
-	AUTH |  DISCONNECT     (<---+----)     (<---+----)          |               |               |
+	AUTH |  DISCONNECT      <---+----      (<---+----)          |               |               |
 	~~~~~|~~~~~~~~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~|~~~~~~~~~~~~~~~|
 	CHAR |  LOGIN REQUEST       |               |           ----+--->           |               |
 	CHAR |  DISCONNECT      <---+----       <---+----      (<---+----)          |               |
