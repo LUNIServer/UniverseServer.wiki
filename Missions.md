@@ -1,6 +1,6 @@
 This table documents the mission ids associated with the respective mission name. It is not needed to implement the server (in the end, the cdclient.fdb file should be used) but it helps to understand where to find the mission and to be able to look it up on e.g. the LEGO Universe Wiki
 
-When a mission is marked with ??? then this means the id appears in the client database, but does not seem to show a mission ingame.
+When a mission is marked with "???", it means the id appears in the client database, but does not show a mission ingame.
 
 
 	14 - Smashing Success [1]
