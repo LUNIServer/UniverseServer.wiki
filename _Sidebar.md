@@ -1,5 +1,7 @@
 ### Pages
-[HOME](./)
+* [Home](./)
+* Game
+  * [Setup](./Setup-Instructions)
 
 ---
 ### Resources
