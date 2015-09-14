@@ -1,5 +1,5 @@
 ### Pages
-[HOME](./LUNIServer/UniverseServer/wiki)
+[HOME](./)
 
 ---
 ### Resources
