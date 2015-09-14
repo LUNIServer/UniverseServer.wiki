@@ -2,9 +2,10 @@
 * [Home](./)
 * Server
   * [Setup](./Setup-Instructions)
+  * [Sessions](./Sessions-Proposal)
 * Game
-  * [Setup](./Commands)
-  * [Setup](./Missions)
+  * [Commands](./Commands)
+  * [Missions](./Missions)
 
 ---
 ### Resources
