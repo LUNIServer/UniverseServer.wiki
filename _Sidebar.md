@@ -4,6 +4,7 @@
   * [Setup](./Setup-Instructions)
   * [Sessions](./Sessions-Proposal)
   * [Connections](./Connection)
+  * [Error Reporting](./Error-Reporting)
 * Game
   * [Commands](./Commands)
   * [Missions](./Missions)
