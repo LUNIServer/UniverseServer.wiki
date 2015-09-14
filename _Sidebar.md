@@ -10,6 +10,9 @@
   * [Missions](./Missions)
 * Development
   * [Getting Started](./Getting-Started-with-LUNI-Development)
+* Setup for old versions
+  * [0.5.1] (./Setup-Server-0.5.1)
+  * [0.6.1] (./Setup-Server-0.6.1)
 
 ---
 ### Resources
