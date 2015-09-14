@@ -1,7 +1,10 @@
 ### Pages
 * [Home](./)
-* Game
+* Server
   * [Setup](./Setup-Instructions)
+* Game
+  * [Setup](./Commands)
+  * [Setup](./Missions)
 
 ---
 ### Resources
