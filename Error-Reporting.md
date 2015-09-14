@@ -5,7 +5,7 @@ When you do that, please provide
 - a detailed description of what you did, ideally a way to reproduce the error
 - A stack trace if it's a server crash an you're running in debug mode
 
-Please upload the logs to a file sharing site like [Pastebin](pastebin.com), to prevent massive blocks of text on discussion pages.
+Please upload the logs to a file sharing site like [Pastebin](http://pastebin.com), to prevent massive blocks of text on discussion pages.
 
 ### Please note
 There are different kinds of "crashes" that can happen, so please pay attention to what happens.
