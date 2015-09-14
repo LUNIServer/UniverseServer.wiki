@@ -3,7 +3,7 @@
 * Server
   * [Setup](./Setup-Instructions)
   * [Sessions](./Sessions-Proposal)
-  * [Connections](./Connections)
+  * [Connections](./Connection)
 * Game
   * [Commands](./Commands)
   * [Missions](./Missions)
